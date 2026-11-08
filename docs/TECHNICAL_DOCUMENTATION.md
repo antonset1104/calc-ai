@@ -80,11 +80,11 @@ calc-ai/
 ├── sw.js                       # Service Worker untuk precache dan offline cache
 ├── _headers                    # Header keamanan (CSP, HSTS, Cache-Control) Cloudflare Pages
 ├── robots.txt                  # Direktif pengindeksan crawler mesin pencari
-├── sitemap.xml                 # XML Sitemap dengan alternate hreflang 11 bahasa
+├── sitemap.xml                 # XML Sitemap beranda canonical
 ├── ads.txt                     # Konfigurasi otorisasi iklan Google AdSense
 ├── build.py                    # Skrip Python untuk build produksi (menghasilkan dist/)
 ├── dev-server.py               # Local HTTP dev server dengan Cache-Control: no-store
-├── tools_gen_sitemap.py        # Generator otomatis XML sitemap multi-bahasa
+├── tools_gen_sitemap.py        # Generator otomatis XML sitemap canonical
 ├── tools_gen_sw.py             # Generator hash precache untuk Service Worker
 ├── test_sit.mjs                # Pengujian statis otomatis (SIT/UAT) Node.js ES Modules
 ├── test_i18n_standalone.mjs    # Validasi integritas terjemahan multi-bahasa

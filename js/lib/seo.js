@@ -352,9 +352,9 @@ export function updateSEO(routeId, lang = 'id') {
   const descText = routeId === 'leaderboard' && DATA_STATUS === 'illustrative'
     ? DATA_NOTICE.illustrative[lang] || DATA_NOTICE.illustrative.en
     : meta.desc[lang] || meta.desc.en || meta.desc.id;
-  // Canonical tanpa fragment: mesin pencari mengabaikan bagian setelah '#',
-  // jadi URL yang benar-benar dapat diindeks adalah varian bahasa.
-  const canonicalUrl = `${BASE_URL}/?lang=${lang}`;
+  // Halaman bahasa memakai shell HTML yang sama. Pertahankan canonical
+  // beranda sampai tiap bahasa punya HTML awal dan konten utama tersendiri.
+  const canonicalUrl = `${BASE_URL}/`;
   // og:url tetap membawa rute supaya tautan yang dibagikan membuka tampilan yang sama.
   const shareUrl = `${BASE_URL}/?lang=${lang}#/${routeId}`;
 
